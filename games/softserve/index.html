@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-TW" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8ec">
+  <meta name="description" content="移動甜筒捲出完美霜淇淋！超擬真 3D 物理體感模擬器，手機與電腦雙平台皆可暢玩。">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="🍦 霜淇淋模擬器 3D | eoElior">
+  <meta property="og:title" content="🍦 霜淇淋模擬器 3D (Soft Serve Simulator)">
+  <meta property="og:description" content="移動甜筒捲出完美霜淇淋！超擬真 3D 物理體感模擬器，手機與電腦雙平台皆可暢玩。">
+  <meta property="og:image" content="./og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="3D霜淇淋與霜淇淋模擬器">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="🍦 霜淇淋模擬器 3D | eoElior">
+  <meta name="twitter:description" content="移動甜筒捲出完美霜淇淋！超擬真 3D 物理體感模擬器，手機與電腦雙平台皆可暢玩。">
+  <meta name="twitter:image" content="./og-image.png">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>🍦 霜淇淋模擬器 3D (Soft Serve Simulator) | eoElior</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "霜淇淋模擬器",
+      "description": "移動甜筒捲出完美霜淇淋！超擬真 3D 物理體感模擬器，手機與電腦雙平台皆可暢玩。",
+      "image": "./og-image.png",
+      "inLanguage": "zh-TW",
+      "genre": "休閒益智",
+      "gamePlatform": "Web瀏覽器",
+      "isAccessibleForFree": true,
+      "author": {
+        "@type": "Person",
+        "name": "nog",
+        "url": "https://nog.cc/"
+      }
+    }
+  </script>
+  <script type="module" crossorigin src="./assets/index-DyGnzn9Y.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BuNqBV4E.css">
+  <style>
+    body {
+      background: radial-gradient(circle at 50% 30%, #fffbf2 0%, #faecd5 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    #app {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .game-shell {
+      width: 100%;
+      height: 100dvh;
+      max-width: 460px;
+      max-height: 880px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 50px rgba(90, 60, 40, 0.16), 0 2px 10px rgba(0, 0, 0, 0.05);
+      border-radius: 28px;
+      background: #fff8ec;
+    }
+    @media (max-width: 500px) {
+      .game-shell {
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+    .pc-controls-guide {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 11.5px;
+      color: #555;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      pointer-events: none;
+      z-index: 10;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      user-select: none;
+    }
+    .pc-controls-guide kbd {
+      background: #edf0df;
+      border: 1px solid #dce4ce;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 11px;
+      color: #3d6558;
+    }
+    @media (max-width: 600px) {
+      .pc-controls-guide {
+        display: none;
+      }
+    }
+    .top-portal-btn {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      z-index: 25;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 11px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(220, 200, 180, 0.6);
+      color: #667eea;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: all 0.2s;
+    }
+    .top-portal-btn:hover {
+      background: #667eea;
+      color: #fff;
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body>
+  <a href="../" class="top-portal-btn" title="返回 eoElior 遊戲專區">🎪 回遊戲區</a>
+  <div class="pc-controls-guide">
+    <span>⌨️ 電腦操作：滑鼠拖曳｜長按 <kbd>Space</kbd> 擠壓 + <kbd>WASD</kbd> / <kbd>↑↓←→</kbd> 旋轉捲動｜<kbd>R</kbd> 重來</span>
+  </div>
+
+  <main id="app" aria-label="霜淇淋模擬器"></main>
+  
+  <dialog id="credits" class="credits" aria-labelledby="credits-title">
+    <div class="credits-body">
+      <h2 id="credits-title" tabindex="-1" autofocus>致謝與授權 (Credits)</h2>
+      <section>
+        <h3>原作者</h3>
+        <p class="credits-author">nog</p>
+        <ul class="credits-links">
+          <li><a href="https://nog.cc/" target="_blank" rel="noopener">nog.cc</a></li>
+          <li><a href="https://x.com/nog" target="_blank" rel="me noopener">X (@nog)</a></li>
+          <li><a href="https://softserve.nog.cc/" target="_blank" rel="noopener">Original Site (softserve.nog.cc)</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>電腦版優化與增強</h3>
+        <p>由 <strong>eoElior</strong> 移植支援電腦版（支援滑鼠全域拖曳、鍵盤 WASD/方向鍵/空白鍵操作與桌面寬螢幕優化）。</p>
+      </section>
+      <section>
+        <h3>授權聲明</h3>
+        <p>3D 渲染採用 <a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>（MIT License）。</p>
+        <details>
+          <summary>three.js 授權條款全文</summary>
+          <div class="credits-license" lang="en">
+            <p>The MIT License</p>
+            <p>Copyright © 2010-2026 three.js authors</p>
+            <p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+            <p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+            <p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+          </div>
+        </details>
+      </section>
+      <form method="dialog"><button class="primary credits-close">關閉</button></form>
+    </div>
+  </dialog>
+  <noscript>
+    <h1>霜淇淋模擬器 3D</h1>
+    <p>移動甜筒捲出完美霜淇淋！超擬真 3D 物理體感模擬器，手機與電腦雙平台皆可暢玩。</p>
+    <p>請啟用 JavaScript 並使用支援 WebGL2 的瀏覽器開啟。</p>
+    <p>原創作者: <a href="https://nog.cc/">nog</a>（<a href="https://x.com/nog" rel="me">X @nog</a>）</p>
+  </noscript>
+</body>
+</html>
